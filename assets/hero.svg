@@ -1,0 +1,18 @@
+<svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ochiq kitob, atom, lampochka, qalam va formula">
+<rect width="480" height="420" rx="32" fill="#e2f5f1"/>
+<circle cx="410" cy="60" r="96" fill="#cfeee6"/><circle cx="50" cy="380" r="76" fill="#cfeee6"/>
+<path d="M56 262v114c66-28 120-26 184 12 64-38 118-40 184-12V262z" fill="#1b2f6b"/>
+<path d="M72 250c58-22 110-20 168 14v108c-58-34-110-36-168-14z" fill="#fff" stroke="#1b2f6b" stroke-width="6" stroke-linejoin="round"/>
+<path d="M408 250c-58-22-110-20-168 14v108c58-34 110-36 168-14z" fill="#fff" stroke="#1b2f6b" stroke-width="6" stroke-linejoin="round"/>
+<path d="M96 282c34-8 70-6 112 12M96 310c34-8 70-6 112 12M96 338c34-8 70-6 112 12M384 282c-34-8-70-6-112 12M384 310c-34-8-70-6-112 12M384 338c-34-8-70-6-112 12" stroke="#8fe8d2" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M240 264v108" stroke="#1b2f6b" stroke-width="6"/>
+<rect x="140" y="128" width="200" height="58" rx="29" fill="#1b2f6b"/>
+<text x="240" y="166" text-anchor="middle" font-family="Trebuchet MS,Arial" font-size="27" font-weight="800" fill="#fff">a² + b² = c²</text>
+<path d="M240 190v22" stroke="#1b2f6b" stroke-width="5" stroke-dasharray="1 9" stroke-linecap="round"/>
+<g transform="translate(88 92)" fill="none" stroke="#0f9b8e" stroke-width="5"><ellipse rx="44" ry="16"/><ellipse rx="44" ry="16" transform="rotate(60)"/><ellipse rx="44" ry="16" transform="rotate(120)"/></g>
+<circle cx="88" cy="92" r="10" fill="#1b2f6b"/>
+<g transform="translate(398 96)"><path d="M0-64v-12M-46-48l-9-9M46-48l9-9M-54-14h-12M54-14h12" stroke="#0f9b8e" stroke-width="5" stroke-linecap="round"/>
+<circle cy="-14" r="36" fill="#fff" stroke="#1b2f6b" stroke-width="6"/><path d="M-9-6l9 15 9-15" fill="none" stroke="#0f9b8e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="-17" y="24" width="34" height="15" rx="5" fill="#8fe8d2" stroke="#1b2f6b" stroke-width="5"/></g>
+<g transform="translate(26 218) rotate(-16)" stroke="#1b2f6b" stroke-width="5" stroke-linejoin="round"><rect x="-12" y="0" width="14" height="22" rx="4" fill="#8fe8d2"/><rect x="2" width="96" height="22" fill="#ff7a90"/><path d="M98 0l28 11-28 11z" fill="#ffe3c2"/><path d="M116 7l10 4-10 4z" fill="#1b2f6b"/></g>
+<path d="M444 190l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#0f9b8e"/><path d="M34 150l3.5 8 8 3.5-8 3.5-3.5 8-3.5-8-8-3.5 8-3.5z" fill="#1b2f6b"/>
+</svg>

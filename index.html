@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziyo — 8-sinf bilim maskani</title>
+<meta name="description" content="8-sinf o'quvchilari uchun maqolalar va tezkor so'z qidiruvi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#app">Asosiy qismga o'tish</a>
+<!-- ADMIN PANEL HAVOLASI (menyuda ko'rinmaydi): index.html#/admin -->
+<!-- SUPERADMIN PANEL HAVOLASI (menyuda ko'rinmaydi): index.html#/superadmin -->
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#/" aria-label="Ziyo — bosh sahifa"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2f6b"/><stop offset="1" stop-color="#0f9b8e"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#lg)"/><path d="M8 13c4-2 8-1 12 2 4-3 8-4 12-2v16c-4-2-8-1-12 2-4-3-8-4-12-2z" fill="#fff"/><path d="M20 15v16" stroke="#0f9b8e" stroke-width="2"/><path d="M30 6l1.3 3 3 1.3-3 1.3L30 15l-1.3-3.4-3-1.3 3-1.3z" fill="#8fe8d2"/></svg><span>Ziyo</span><small>8-sinf</small></a>
+    <nav class="nav" aria-label="Asosiy menyu"><a href="#/">Bosh sahifa</a><a href="#/articles">Maqolalar</a><a href="#/about">Biz haqimizda</a></nav>
+    <div class="hdr-act">
+      <button id="theme" class="tgl" role="switch" aria-checked="false" aria-label="Tungi rejim"><span>☀️</span><span>🌙</span><i class="knob"></i></button>
+      <a class="btn search-btn" href="#/search" aria-label="Qidiruv (/)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg><span>Qidirish</span></a>
+    </div>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div><b>Ziyo</b><p>8-sinf o'quvchilari uchun qulay o'quv maskani.</p></div>
+    <div><a href="#/">Bosh sahifa</a> · <a href="#/articles">Maqolalar</a> · <a href="#/about">Biz haqimizda</a> · <a href="#/search">Qidiruv</a></div>
+    <p class="copy">© <span id="yr"></span> Ziyo. Barcha huquqlar himoyalangan.</p>
+  </div>
+</footer>
+<button id="up" class="up" aria-label="Yuqoriga" hidden>↑</button>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
